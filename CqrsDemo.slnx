@@ -1,3 +1,8 @@
 <Solution>
-  <Project Path="CqrsDemo.csproj" />
+  <Folder Name="/src/">
+    <Project Path="CqrsDemo.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="../CqrsDemo.Tests/CqrsDemo.Tests.csproj" />
+  </Folder>
 </Solution>
